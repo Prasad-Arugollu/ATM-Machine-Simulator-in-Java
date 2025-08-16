@@ -4,7 +4,7 @@
 
 ## Description 📝
 
-This Java project simulates a basic ATM machine, allowing users to perform operations such as viewing their balance, withdrawing funds, depositing funds, and viewing a mini-statement of their transactions. The simulator provides a command-line interface for interacting with the ATM functionalities.
+This Java project simulates a basic ATM machine, allowing users to perform operations such as viewing their balance, withdrawing funds, depositing funds, and viewing a mini-statement of their transactions. The simulator provides a command-line interface for interacting with the ATM functionalities. It uses a simple authentication method with a predefined ATM number and PIN.
 
 ## Table of Contents 📚
 
@@ -30,7 +30,7 @@ This Java project simulates a basic ATM machine, allowing users to perform opera
 
 ## Installation ⚙️
 
-No installation required. The code is ready to be compiled and run in a Java environment.
+No installation required beyond a standard Java development environment (JDK). The code is ready to be compiled and run.
 
 ## Usage 🚀
 
@@ -86,10 +86,10 @@ ATM-Machine-Simulator-in-Java/
 └── README.md
 ```
 
-*   `Atm.java`: Represents the ATM class with balance, deposit, and withdraw functionalities.
-*   `AtmMain.java`: The main class that contains the entry point and user interface logic.
-*   `AtmOperationImpl.java`: Implements the ATM operations interface.
-*   `AtmOperationInterf.java`: Defines the interface for ATM operations.
+*   `Atm.java`: Represents the ATM class with balance, deposit, and withdraw functionalities (getters and setters).
+*   `AtmMain.java`: The main class that contains the entry point, user authentication, and user interface logic.
+*   `AtmOperationImpl.java`: Implements the `AtmOperationInterf` interface, providing the actual implementation for ATM operations like deposit, withdraw, and viewing the mini-statement.
+*   `AtmOperationInterf.java`: Defines the interface for ATM operations, outlining the methods that any ATM operation implementation must provide.
 *   `README.md`: Documentation file for the project.
 
 ## Contributing 🤝
